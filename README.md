@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👋 Hi, I'm Luiz Roberto! 💻 Computer Science student 🌐 Fluent in English 🚀 Passionate about technology, programming, and continuous learning
 
 <!--
 **LRVicari/LRVicari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
